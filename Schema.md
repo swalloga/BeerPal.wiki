@@ -1,1 +1,94 @@
-Schema
+
+### `users`
+
+
+| **column name**  | **data type** | **details**               |
+| ---------------- | :-----------: | ------------------------- |
+| `id`             | integer       | not null, primary key     |
+| `username`       | string        | not null, indexed         |
+| `beers_left`     | integer       | not null, default: 24     |
+| `preferred_city` | string        | not null, default: "New York" |
+| `name`           | string        | optional                  |
+| `company_name`   | string        | optional                  |
+| `image_url`      | string        | optional                  |
+| `password_digest`| string        | not null                  |
+| `session_token`  | string        | not null, indexed, unique |
+| `password_digest`| string        | not null                  |
+* index on email, unique: true
+* index on session_token, unique true
+
+
+***
+
+### `beers`
+
+
+| **column name**  | **data type** | **details**               |
+| ---------------- | :-----------: | ------------------------- |
+| `id`             | integer       | not null, primary key     |
+| `name`           | string        | not null, indexed         |
+| `description`    | string        | not null                  |
+| `price`          | string        | not null                  |
+| `abv`            | float         | not null                  |
+| `size`           | string        | not null, default: "12oz" |
+| `packaging`      | string        | not null, default: draft  |
+| `image_url`      | string        | not null                  |
+| `bar_id`         | integer       | not null, foreign key, indexed|
+* `bar_id` references `bars`
+* index on `bar_id`
+
+***
+
+### `bars`
+
+| **column name**  | **data type** | **details**               |
+| ---------------- | :-----------: | ------------------------- |
+| `id`             | integer       | not null, primary key     |
+| `name`           | string        | not null                  |
+| `address`        | string        | not null                  |
+| `latitude`       | float         | not null                  |
+| `longitude`      | float         | not null                  |
+| `city_id`        | integer       | not null, foreign key, indexed|
+* `city_id` references `cities`
+* index on `city_id`
+
+***
+
+### `cities`
+
+| **column name**  | **data type** | **details**               |
+| ---------------- | :-----------: | ------------------------- |
+| `id`             | integer       | not null, primary key     |
+| `name`           | string        | not null                  |
+| `latitude`       | float         | not null                  |
+| `longitude`      | float         | not null                  |
+
+***
+
+### `reservations`
+
+| **column name**  | **data type** | **details**               |
+| ---------------- | :-----------: | ------------------------- |
+| `id`             | integer       | not null, primary key     |
+| `user_id`        | integer       | not null, foreign key, indexed|
+| `beer_id`        | integer       | not null, foreign key, indexed|
+| `date`           | date          | not null                  |
+| `time`           | time          | not null                  |
+* `user_id` references `users`
+* `beer_id` references `beers`
+* index on `user_id`
+* index on `beer_id`
+
+***
+
+### `favorites` (favorite bars)
+
+| **column name**  | **data type** | **details**               |
+| ---------------- | :-----------: | ------------------------- |
+| `id`             | integer       | not null, primary key     |
+| `user_id`        | integer       | not null, foreign key, indexed|
+| `bar_id`         | integer       | not null, foreign key, indexed|
+* `user_id` references `users`
+* `bar_id` references `bars`
+* index on `[:user_id, :bar_id], unique: true`
+* index on `bar_id`
