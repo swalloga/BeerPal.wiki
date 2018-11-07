@@ -10,4 +10,4 @@ Welcome to the BeerPal wiki!
 
   
 
-![yummy beers](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfpiOs0v4yNrihOiw2Uhz0WBAZu3AQeya_Umyjcc2k8mdDKcKP)
+![yummy beers](http://www.beercafe.co.uk/images/beer-glasgow.jpg)
