@@ -29,7 +29,7 @@
 | `id`             | integer       | not null, primary key     |
 | `name`           | string        | not null, indexed         |
 | `description`    | string        | not null                  |
-| `price`          | string        | not null                  |
+| `price`          | float         | not null                  |
 | `abv`            | float         | not null                  |
 | `size`           | string        | not null, default: "12oz" |
 | `packaging`      | string        | not null, default: draft  |
