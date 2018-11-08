@@ -7,6 +7,7 @@
 | ---------------- | :-----------: | ------------------------- |
 | `id`             | integer       | not null, primary key     |
 | `username`       | string        | not null, indexed         |
+| `email`          | string        | not null         |
 | `beers_left`     | integer       | not null, default: 24     |
 | `preferred_city` | string        | not null, default: "New York" |
 | `name`           | string        | optional                  |
