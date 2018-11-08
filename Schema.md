@@ -32,7 +32,6 @@
 | `price`          | float         | not null                  |
 | `abv`            | float         | not null                  |
 | `size`           | string        | not null, default: "12oz" |
-| `packaging`      | string        | not null, default: draft  |
 | `image_url`      | string        | not null                  |
 | `bar_id`         | integer       | not null, foreign key, indexed|
 * `bar_id` references `bars`
