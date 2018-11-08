@@ -1,12 +1,11 @@
 ## Sample State
-
-`{   
-  entities: {  
-    beers: {  
-      1: {  
-        id: 1,  
-        name: "Guiness",  
-        description: "Guinness stout is made from water, barley, roast malt extract, hops, and brewer's yeast. A portion of the barley is roasted to give Guinness its dark colour and characteristic taste.",  
+    { 
+      entities: {  
+        beers: {  
+          1: {  
+            id: 1,  
+            name: "Guiness",  
+            description: "Guinness stout is made from water, barley, roast malt extract, hops, and brewer's yeast. A portion of the barley is roasted to give Guinness its dark colour and characteristic taste.",  
         price: 5,  
         abv: 4.2,  
         barIds: [11, 25]  
@@ -67,13 +66,13 @@
         userId: 11,
         barId: 5,
       },
+     }
+    },
+     ui: {
+     loading: true/false
+     },
+     errors: {
+       login: ["Incorrect username/password combination"],
+     },
+     session: { currentUserId: 5 }
     }
-  },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-  },
-  session: { currentUserId: 5 }
-}`
