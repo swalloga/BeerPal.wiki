@@ -1,7 +1,7 @@
 Welcome to the BeerPal wiki!
 # BeerPal Design Documents
 
-### [BeerPal Live](beerpal.com) | [MealPal OG](https://mealpal.com/)
+### [BeerPal Live]() | [MealPal OG](https://mealpal.com/)
 🍺 [MVP List](https://github.com/swalloga/BeerPal/wiki/MVP-List)  
 🍺 [Database Schema](https://github.com/swalloga/BeerPal/wiki/Schema)  
 🍺 [Sample State](https://github.com/swalloga/BeerPal/wiki/Sample-State)  
