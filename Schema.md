@@ -32,7 +32,7 @@
 | `price`          | float         | not null                  |
 | `abv`            | float         | not null                  |
 | `image_url`      | string        | not null                  |
-| `bar_id`         | integer       | not null, foreign key, indexed|
+| `bar_ids`         | array       | foreign key, indexed|
 * `bar_id` references `bars`
 * index on `bar_id`
 
