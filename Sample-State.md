@@ -7,8 +7,7 @@
             name: "Guiness",  
             description: "Guinness stout is made from water, barley, roast malt extract, hops, and brewer's yeast. A portion of the barley is roasted to give Guinness its dark colour and characteristic taste.",  
             price: 5,  
-            abv: 4.2,  
-            barIds: [11, 25]  
+            abv: 4.2,   
           },  
           2: {
             id: 2,
@@ -16,7 +15,6 @@
             description: "Bud Light is brewed using a blend of premium aroma hop varieties, both American-grown and imported, and a combination of barley malts and rice. Its superior drinkability and refreshing flavor makes it the world's favorite light beer.",
             price: 5,
             abv: 4.3,
-            barIds: [11, 25]
           },
           3: {
             id: 3,
@@ -24,7 +22,6 @@
             description: "Heineken Lager Beer (Dutch: Heineken Pilsener), or simply Heineken (Dutch pronunciation: [ˈɦɛinəkən]) is a pale lager beer with 5% alcohol by volume produced by the Dutch brewing company Heineken International. Heineken is well known for its signature green bottle and red star.",
             price: 5,
             abv: 5,
-            barIds: [11, 25]
           }
         },
         users: {
