@@ -1,4 +1,4 @@
-BeerPal, a MealPal clone, is a happy hour service that allows users to reserve select beers for less than $5 to kick off happy hour.
+BeerPal, a MealPal clone, is a happy hour service that allows users to reserve select beers for $5 to kick off happy hour.
 
 ### 1. Hosting on Heroku (11/13/18)
 
