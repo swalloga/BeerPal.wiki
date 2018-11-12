@@ -19,8 +19,8 @@
 
 * `BeerIndexContainer` + `BeerIndex`
   * Components:
-    * BeerIndexItem
-      * State: beers[:id], bars[:id]
+    * `BeerIndexItem`
+      * State: `beers[:id]`, `bars[:id]`
 * `ReservationsIndexContainer` + `ReservationsIndex`
   * Components:
     * `ReservationsIndexItem`
