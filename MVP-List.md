@@ -30,7 +30,7 @@ BeerPal, a MealPal clone, is a happy hour service that allows users to reserve s
 * Smooth, bug-free navigation
 * Appropriate seed data
 
-### 7. A production README (11/22/18, 1 day)
+### 7. A production README (11/22/18)
 
 ## Bonus Features:
 
