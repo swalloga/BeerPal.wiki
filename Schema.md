@@ -51,7 +51,20 @@
 | `city_id`        | integer       | not null, foreign key, indexed|
 * `city_id` references `cities`
 * index on `city_id`
+  
+***
 
+### `bar_beers`
+
+| **column name**  | **data type** | **details**               |
+| ---------------- | :-----------: | ------------------------- |
+| `id`             | integer       | not null, primary key     |
+| `bar_id`         | integer       | not null, foreign key, indexed     |
+| `beer_id`        | integer       | not null, foreign key, indexed     |
+* `bar_id` references `bars`
+* `beer_id` references `beers`
+* index on `beer_id` and `bar_id`
+  
 ***
 
 ### `cities`
