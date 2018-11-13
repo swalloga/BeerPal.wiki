@@ -6,7 +6,7 @@
 | **column name**  | **data type** | **details**               |
 | ---------------- | :-----------: | ------------------------- |
 | `id`             | integer       | not null, primary key     |
-| `username`       | string        | not null, indexed         |
+| `username`       | string        | not null, unique, indexed |
 | `email`          | string        | not null                  |
 | `beer_allowance` | integer       | not null, default: 0      |
 | `preferred_city` | string        | not null, default: "New York" |
