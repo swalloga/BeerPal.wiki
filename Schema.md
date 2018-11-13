@@ -8,14 +8,13 @@
 | `id`             | integer       | not null, primary key     |
 | `username`       | string        | not null, unique, indexed |
 | `email`          | string        | not null                  |
+| `name`           | string        | optional                  |
 | `beer_allowance` | integer       | not null, default: 0      |
 | `preferred_city` | string        | not null, default: "New York" |
-| `name`           | string        | optional                  |
 | `company_name`   | string        | optional                  |
 | `image_url`      | string        | optional                  |
 | `password_digest`| string        | not null                  |
 | `session_token`  | string        | not null, indexed, unique |
-| `password_digest`| string        | not null                  |
 * index on email, unique: true
 * index on session_token, unique true
 
