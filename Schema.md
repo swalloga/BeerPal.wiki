@@ -8,7 +8,7 @@
 | `id`             | integer       | not null, primary key     |
 | `username`       | string        | not null, indexed         |
 | `email`          | string        | not null                  |
-| `beer_allowance` | integer       | not null, default: 6      |
+| `beer_allowance` | integer       | not null, default: 0      |
 | `preferred_city` | string        | not null, default: "New York" |
 | `name`           | string        | optional                  |
 | `company_name`   | string        | optional                  |
