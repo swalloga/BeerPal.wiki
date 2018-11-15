@@ -31,7 +31,7 @@
 | `description`    | string        | not null                  |
 | `price`          | float         | not null                  |
 | `abv`            | float         | not null                  |
-| `image_url`      | string        | not null                  |
+| `image_url`      | string        |                           |
 | `bar_ids`        | array         | foreign key, indexed|
 * `bar_id` references `bars`
 * index on `bar_id`
