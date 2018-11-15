@@ -60,6 +60,7 @@
 | `id`             | integer       | not null, primary key     |
 | `bar_id`         | integer       | not null, foreign key, indexed     |
 | `beer_id`        | integer       | not null, foreign key, indexed     |
+| `date`           | date .        | not null .                |
 * `bar_id` references `bars`
 * `beer_id` references `beers`
 * index on `beer_id` and `bar_id`
