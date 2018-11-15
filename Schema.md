@@ -45,8 +45,8 @@
 | `id`             | integer       | not null, primary key     |
 | `name`           | string        | not null                  |
 | `address`        | string        | not null                  |
-| `latitude`       | float         | not null                  |
-| `longitude`      | float         | not null                  |
+| `latitude`       | float         | not null, default: 74.0060|
+| `longitude`      | float         | not null, default: 40.7128 |
 | `city_id`        | integer       | not null, foreign key, indexed|
 * `city_id` references `cities`
 * index on `city_id`
@@ -60,7 +60,7 @@
 | `id`             | integer       | not null, primary key     |
 | `bar_id`         | integer       | not null, foreign key, indexed     |
 | `beer_id`        | integer       | not null, foreign key, indexed     |
-| `date`           | date .        | not null .                |
+| `date`           | date          | not null                  |
 * `bar_id` references `bars`
 * `beer_id` references `beers`
 * index on `beer_id` and `bar_id`
