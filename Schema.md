@@ -85,7 +85,6 @@
 | `id`             | integer       | not null, primary key     |
 | `user_id`        | integer       | not null, foreign key, indexed|
 | `bar_beers_id`   | integer       | not null, foreign key, indexed|
-| `date`           | date          | not null                  |
 | `time`           | time          | not null                  |
 * `user_id` references `users`
 * `beer_id` references `beers`
